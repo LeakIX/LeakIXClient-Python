@@ -8,7 +8,15 @@ and this project adheres to
 
 ## [Unreleased]
 
+### Added
+
+- Add the plugins missing from the `Plugin` enum (208 entries, including
+  `MitelMiCollabPlugin`) ([7141d28], [#144])
+
 ### Infrastructure
+
+- Upgrade locked dependencies to fix pip-audit findings in certifi,
+  filelock, msgpack, pip, urllib3 and virtualenv ([1fe225b], [#144])
 
 - CI/tooling: adopt the common CI and tooling setup: coverage gate,
   pip-audit, TruffleHog secret scanning, zizmor workflow SAST with hardened
@@ -116,6 +124,8 @@ and this project adheres to
 [0.1.9]: https://github.com/LeakIX/LeakIXClient-Python/releases/tag/v0.1.9
 
 <!-- Commit links -->
+[7141d28]: https://github.com/LeakIX/LeakIXClient-Python/commit/7141d28
+[1fe225b]: https://github.com/LeakIX/LeakIXClient-Python/commit/1fe225b
 [fde4aa5]: https://github.com/LeakIX/LeakIXClient-Python/commit/fde4aa5
 [dbb4d57]: https://github.com/LeakIX/LeakIXClient-Python/commit/dbb4d57
 [d9e4bf8]: https://github.com/LeakIX/LeakIXClient-Python/commit/d9e4bf8
@@ -142,6 +152,7 @@ and this project adheres to
 [4dd4948]: https://github.com/LeakIX/LeakIXClient-Python/commit/4dd4948
 
 <!-- PR links -->
+[#144]: https://github.com/LeakIX/LeakIXClient-Python/pull/144
 [#85]: https://github.com/LeakIX/LeakIXClient-Python/issues/85
 [#84]: https://github.com/LeakIX/LeakIXClient-Python/issues/84
 [#66]: https://github.com/LeakIX/LeakIXClient-Python/pull/66
